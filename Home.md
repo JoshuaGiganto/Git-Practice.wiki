@@ -1,1 +1,2 @@
-My own WIKIWIKI
+My own WIKIWIKI! with Joshus Giganto!!
+
